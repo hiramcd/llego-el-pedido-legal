@@ -78,55 +78,63 @@
 <body>
   <main class="container">
     <header>
-      <span class="badge">Llegó el pedido! • Android</span>
+      <span class="badge">Llegó el pedido! • Android &amp; iOS</span>
       <h1>Política de Privacidad</h1>
-      <p class="updated">Última actualización: 15 de diciembre de 2026</p>
+      <p class="updated">Última actualización: 19 de diciembre de 2026</p>
     </header>
 
     <p>
       Esta Política de Privacidad describe cómo la aplicación móvil <strong>Llegó el pedido!</strong>
       (desarrollada por <strong>Acid Studio MX / Hiram Castro</strong>) maneja la información y los permisos
-      en tu dispositivo Android.
+      en dispositivos <strong>Android</strong> y <strong>iOS (iPhone)</strong>.
     </p>
 
-    <h2>1. Procesamiento 100% local de archivos PDF y pedidos</h2>
+    <h2>1. Procesamiento 100 % local de archivos PDF y pedidos</h2>
     <p>
       Los archivos PDF de pedidos o facturas que importas en la aplicación se leen y procesan
-      <strong>exclusivamente de forma local dentro de tu dispositivo</strong>.
+      <strong>exclusivamente de forma local dentro de tu dispositivo</strong> (mediante PDFBox en Android y PDFKit en iOS).
     </p>
     <ul>
-      <li>No subimos, almacenamos ni compartimos tus archivos PDF ni los nombres o datos de tus asociados en servidores externos.</li>
-      <li>El progreso de tu distribución semanal y tu nombre de saludo personalizado se guardan únicamente en el almacenamiento privado de tu teléfono y se eliminan cuando descartas la sesión o desinstalas la aplicación.</li>
+      <li>No subimos, almacenamos ni compartimos tus archivos PDF ni los nombres, folios o datos de tus asociados en servidores externos.</li>
+      <li>No requerimos crear cuenta ni iniciar sesión.</li>
+      <li>El progreso de tu distribución semanal y tu nombre de saludo personalizado se guardan únicamente en el almacenamiento privado local de tu teléfono y se eliminan cuando descartas la sesión o desinstalas la aplicación.</li>
     </ul>
 
     <h2>2. Uso del permiso de Cámara</h2>
     <p>
-      La aplicación solicita acceso a la cámara (<code>android.permission.CAMERA</code>) únicamente para leer
-      códigos de barras de productos en tiempo real mediante reconocimiento local en el dispositivo (Google ML Kit).
+      La aplicación solicita acceso a la cámara únicamente para leer códigos de barras de productos en tiempo real
+      mediante reconocimiento local en el dispositivo (Google ML Kit en Android y Apple AVFoundation en iOS).
     </p>
     <ul>
       <li>No tomamos, guardamos ni transmitimos fotografías ni videos.</li>
       <li>El procesamiento de la cámara ocurre únicamente mientras la pantalla del escáner está abierta y activa.</li>
     </ul>
 
-    <h2>3. Publicidad (Google AdMob)</h2>
+    <h2>3. Publicidad (Google AdMob) y Transparencia de Rastreo en iOS (ATT)</h2>
     <p>
-      La versión gratuita publicada en Google Play utiliza <strong>Google AdMob</strong> para mostrar anuncios
-      (banners e intersticiales). Google AdMob puede recopilar y procesar ciertos datos técnicos de forma automática
-      para mostrar y medir anuncios, tales como:
+      La versión gratuita publicada en <strong>Google Play</strong> y <strong>Apple App Store</strong> utiliza
+      <strong>Google AdMob</strong> para mostrar anuncios (banners en pantallas de inicio/revisión e intersticiales
+      con intervalo de espera). La pantalla de escaneo permanece libre de anuncios. Google AdMob puede recopilar y
+      procesar ciertos datos técnicos de forma automática para mostrar y medir anuncios, tales como:
     </p>
     <ul>
-      <li>Identificador de publicidad de Android (Advertising ID).</li>
-      <li>Dirección IP aproximada, información básica del dispositivo y diagnósticos de rendimiento de anuncios.</li>
-      <li>Interacciones con los anuncios mostrados.</li>
+      <li>Identificador de publicidad del dispositivo (Advertising ID en Android o IDFA en iOS únicamente si otorgas tu consentimiento mediante el aviso de <em>App Tracking Transparency</em>).</li>
+      <li>Ubicación aproximada inferida por dirección IP, información técnica del dispositivo y diagnósticos de rendimiento de anuncios.</li>
+      <li>Interacciones con los anuncios mostrados y atribución agregada mediante Apple <em>SKAdNetwork</em>.</li>
     </ul>
     <p>
-      Puedes consultar cómo Google usa los datos en sus servicios publicitarios en:
+      En <strong>iOS</strong>, la aplicación te preguntará mediante el aviso nativo de <em>App Tracking Transparency (ATT)</em>
+      si deseas permitir el rastreo para anuncios personalizados. Si eliges <em>«Pedir a la app que no rastree»</em>,
+      podrás usar todas las funciones de la aplicación normalmente con anuncios no personalizados.
+    </p>
+    <p>
+      Puedes consultar cómo Google usa los datos en sus servicios publicitarios en
       <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">
         https://policies.google.com/technologies/ads
       </a>
-      y administrar o restablecer tu identificador de publicidad desde los ajustes de tu dispositivo Android
-      (<em>Configuración &gt; Google &gt; Anuncios</em>).
+      y cambiar tus preferencias en cualquier momento desde los ajustes de tu teléfono:
+      en Android en <em>Configuración &gt; Google &gt; Anuncios</em>, y en iOS en
+      <em>Configuración &gt; Privacidad y seguridad &gt; Rastreo</em>.
     </p>
 
     <h2>4. Privacidad de menores</h2>
@@ -145,12 +153,12 @@
     <h2>6. Cambios a esta política</h2>
     <p>
       Podemos actualizar esta Política de Privacidad ocasionalmente para reflejar mejoras en la aplicación o cambios
-      legales. La fecha de última actualización siempre aparecerá en la parte superior de esta página.
+      normativos. La fecha de última actualización siempre aparecerá en la parte superior de esta página.
     </p>
 
-    <h2>7. Contacto</h2>
+    <h2>7. Contacto y soporte</h2>
     <p>
-      Si tienes dudas o comentarios sobre esta Política de Privacidad, puedes escribirnos a:<br />
+      Si tienes dudas, solicitudes de soporte o comentarios sobre esta Política de Privacidad, escríbenos a:<br />
       <strong>Desarrollador:</strong> Hiram Castro — Acid Studio MX<br />
       <strong>Correo de soporte:</strong>
       <a href="mailto:dev.acidstudio@gmail.com">dev.acidstudio@gmail.com</a>
